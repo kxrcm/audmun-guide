@@ -198,3 +198,11 @@ footer p {
   width: 21px;
   height: 21px;
 }
+
+.conference-logo {
+  display: block;
+  width: 124px;
+  height: auto;
+  margin: 0 auto 22px;
+  object-fit: contain;
+}
